@@ -1,1 +1,1 @@
-# Git Collaboration Project - Developed by Aravind
+# Git Collaboration Project - Developed by Aravind and Team
