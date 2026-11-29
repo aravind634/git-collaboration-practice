@@ -1,1 +1,1 @@
-# git-collaboration-practice
+# Git Collaboration Project - Team Development
